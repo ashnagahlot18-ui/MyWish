@@ -93,6 +93,9 @@
       margin: 15px;
       box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
+
+    /* Hide the YouTube iframe */
+    #bg-music { display: none; }
   </style>
 </head>
 <body>
@@ -111,6 +114,15 @@
     <button id="yes">YES 💖</button>
     <button id="no">NO 🙄</button>
   </div>
+
+  <!-- Hidden YouTube audio for "A Thousand Years" -->
+  <iframe id="bg-music" width="0" height="0"
+    src="https://www.youtube.com/embed/TA1W-pHNKl8?autoplay=1&loop=1&playlist=TA1W-pHNKl8"
+    title="A Thousand Years"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
 
   <script>
     const noBtn = document.getElementById("no");
@@ -169,8 +181,8 @@
 
     // Automatic "I Will Always Love You" popup after 3 seconds
     setTimeout(() => alert("I Will Always Love You ❤️"), 3000);
-
   </script>
 
 </body>
 </html>
+
